@@ -18,8 +18,8 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
@@ -45,8 +45,8 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
@@ -72,8 +72,8 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
@@ -99,8 +99,8 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
@@ -126,8 +126,8 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
@@ -153,8 +153,35 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-11-23",
-    "lastVerified": "2026-11-23",
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
+    "sourceBacked": true,
+    "verificationStatus": "verified",
+    "rateStatus": "Official group program confirmed",
+    "confidence": 1.0,
+    "discoverySource": "Wikimedia discovery; official venue source verification"
+  },
+  {
+    "id": "verified-raleigh-nc-north-carolina-museum-of-natural-sciences",
+    "cityId": "raleigh-nc",
+    "name": "North Carolina Museum of Natural Sciences",
+    "category": "Museums & art",
+    "address": "",
+    "website": "https://naturalsciences.org/",
+    "regularSource": "https://naturalsciences.org/",
+    "groupSource": "https://www.naturalsciences.org/plan-your-visit-group-visit",
+    "regularPrice": "See official admission page",
+    "regularDetails": [],
+    "groupPrice": "See official group page",
+    "groupDetails": [],
+    "savings": "",
+    "minimum": "See official group page",
+    "eligibility": "General groups; confirm with venue",
+    "bookingNotes": [
+      "Confirm final pricing on the linked official source"
+    ],
+    "lastChecked": "2026-12-03",
+    "lastVerified": "2026-12-03",
     "sourceBacked": true,
     "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
