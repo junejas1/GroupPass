@@ -18,10 +18,10 @@
     "bookingNotes": [
       "Confirm final pricing on the linked official source"
     ],
-    "lastChecked": "2026-12-16",
-    "lastVerified": "2026-11-26",
+    "lastChecked": "2026-12-26",
+    "lastVerified": "2026-12-26",
     "sourceBacked": true,
-    "verificationStatus": "needs_recheck",
+    "verificationStatus": "verified",
     "rateStatus": "Official group program confirmed",
     "confidence": 1.0,
     "discoverySource": "Wikimedia discovery; official venue source verification"
